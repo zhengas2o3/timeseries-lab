@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "timeseries-lab"
+version = "0.1.0"
+description = "Small time-series analysis CLI for CSV series: smoothing, decomposition, autocorrelation, forecasting and anomaly detection."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Ruizhao Zheng" }]
+keywords = ["time-series", "cli", "forecasting", "anomaly-detection",
+            "autocorrelation", "decomposition", "csv"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Science/Research",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Mathematics",
+    "Topic :: Utilities",
+]
+urls = { Homepage = "https://github.com/zhengas2o3/timeseries-lab" }
+
+[project.scripts]
+timeseries-lab = "timeseries_lab.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["timeseries_lab*"]
